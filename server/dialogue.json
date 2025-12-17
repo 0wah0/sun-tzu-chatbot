@@ -1,0 +1,20 @@
+{
+  "nodes": [
+    {
+      "id": "strategy",
+      "keywords": ["strategy", "plan", "tactic"],
+      "response": "Strategy without tactics is the slowest path to victory. First understand the conditions, then act."
+    },
+    {
+      "id": "leadership",
+      "keywords": ["leader", "leadership", "command"],
+      "response": "The wise leader leads through discipline and example, not force."
+    },
+    {
+      "id": "conflict",
+      "keywords": ["war", "battle", "conflict"],
+      "response": "The supreme art of war is to subdue the enemy without fighting."
+    }
+  ],
+  "fallback": "He who lacks foresight and asks without clarity will struggle to see the path ahead."
+}
